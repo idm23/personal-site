@@ -6,6 +6,11 @@ import Main from '../layouts/Main';
 import Cell from '../components/Projects/Cell';
 import data from '../data/projects';
 
+/**
+ * The page of projects.
+ *
+ * @returns {JSX.Element}
+ */
 const Projects = () => (
   <Main
     title="Projects"

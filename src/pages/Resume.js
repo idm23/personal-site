@@ -22,6 +22,11 @@ const sections = [
   'References',
 ];
 
+/**
+ * The resume page, with links to its sections.
+ *
+ * @returns {JSX.Element}
+ */
 const Resume = () => (
   <Main
     title="Resume"

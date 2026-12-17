@@ -13,6 +13,11 @@ const sections = [
   'Wines',
 ];
 
+/**
+ * The page on life outside of work, with links to its sections.
+ *
+ * @returns {JSX.Element}
+ */
 const Personal = () => (
   <Main
     title="Personal"

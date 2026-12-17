@@ -2,6 +2,14 @@ import React from 'react';
 import PropTypes from 'prop-types';
 import dayjs from 'dayjs';
 
+/**
+ * One project: its title, date, picture and description.
+ *
+ * @param {Object} props
+ * @param {{title: string, link: string, image: string, date: string, desc: string}} props.data -
+ *   What the cell shows; `image` is a path under `public/`.
+ * @returns {JSX.Element}
+ */
 const Cell = ({ data }) => (
   <div className="cell-container">
     <article className="mini-post">

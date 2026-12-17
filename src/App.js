@@ -35,6 +35,11 @@ const App = () => (
   </BrowserRouter>
 );
 */
+/**
+ * The site's router: each path and the page it shows.
+ *
+ * @returns {JSX.Element}
+ */
 const App = () => (
   <BrowserRouter basename={PUBLIC_URL}>
     <Suspense fallback={<Main />}>

@@ -1,6 +1,13 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 
+/**
+ * One degree: its name, school and year.
+ *
+ * @param {Object} props
+ * @param {{degree: string, link: string, school: string, year: number}} props.data - The degree.
+ * @returns {JSX.Element}
+ */
 const Degree = ({ data }) => (
   <article className="degree-container">
     <header>

@@ -8,6 +8,11 @@ if (NODE_ENV === 'production') {
   ReactGA.initialize(REACT_APP_GA_TRACKING_ID);
 }
 
+/**
+ * Reports each page visited to Google Analytics, in production only. Shows nothing.
+ *
+ * @returns {null}
+ */
 const Analytics = () => {
   const { pathname } = useLocation();
 

@@ -5,6 +5,11 @@ import routes from '../../data/routes';
 
 const Menu = lazy(() => import('react-burger-menu/lib/menus/slide'));
 
+/**
+ * The menu button of narrow screens, and the menu it slides open.
+ *
+ * @returns {JSX.Element}
+ */
 const Hamburger = () => {
   const [open, setOpen] = useState(false);
 

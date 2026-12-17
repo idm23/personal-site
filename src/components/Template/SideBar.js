@@ -5,6 +5,11 @@ import { Link } from 'react-router-dom';
 
 const { PUBLIC_URL } = process.env; // set automatically from package.json:homepage
 
+/**
+ * The sidebar: a photo, a one-line introduction and contact details.
+ *
+ * @returns {JSX.Element}
+ */
 const SideBar = () => (
   <section id="sidebar">
     <section id="intro">

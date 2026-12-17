@@ -3,6 +3,11 @@ import React from 'react';
 import cards from '../../data/personal/cooking_cards';
 import Card from './Card';
 
+/**
+ * The cooking section: a row of cards that scrolls sideways.
+ *
+ * @returns {JSX.Element}
+ */
 const Cooking = () => (
   <div className="cooking">
     <div className="link-to" id="cooking" />

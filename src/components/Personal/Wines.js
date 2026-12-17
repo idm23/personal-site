@@ -3,6 +3,11 @@ import React from 'react';
 import cards from '../../data/personal/wine_cards';
 import Card from './Card';
 
+/**
+ * The wines section: an introduction and a row of cards that scrolls sideways.
+ *
+ * @returns {JSX.Element}
+ */
 const Wines = () => (
   <div className="wines">
     <div className="link-to" id="wines" />

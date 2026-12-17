@@ -1,5 +1,10 @@
 import React, { useState, useEffect } from 'react';
 
+/**
+ * An age in years that counts up as it is watched.
+ *
+ * @returns {JSX.Element}
+ */
 const Age = () => {
   const [age, setAge] = useState();
 

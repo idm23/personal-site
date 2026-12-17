@@ -3,6 +3,13 @@ import PropTypes from 'prop-types';
 
 import Course from './Courses/Course';
 
+/**
+ * The courses as list items, by university (last in the alphabet first), then by number.
+ * Sorts the array it is given.
+ *
+ * @param {Object[]} courses - The courses, as `Course` takes them.
+ * @returns {JSX.Element[]}
+ */
 const getRows = (courses) => courses.sort((a, b) => {
   let ret = 0;
   if (a.university > b.university) ret = -1;
@@ -18,6 +25,13 @@ const getRows = (courses) => courses.sort((a, b) => {
   />
 ));
 
+/**
+ * The resume's list of selected courses.
+ *
+ * @param {Object} props
+ * @param {Object[]} props.data - The courses, as `Course` takes them, with their `university`.
+ * @returns {JSX.Element}
+ */
 const Courses = ({ data }) => (
   <div className="courses">
     <div className="link-to" id="courses" />

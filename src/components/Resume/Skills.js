@@ -4,6 +4,12 @@ import PropTypes from 'prop-types';
 import CategoryButton from './Skills/CategoryButton';
 import SkillBar from './Skills/SkillBar';
 
+/**
+ * The section's first state: every skill, with only the 'All' button on.
+ *
+ * @param {Object} props - The component's `categories` and `skills`.
+ * @returns {{buttons: Object<string, boolean>, skills: Object[]}}
+ */
 const handleProps = ({ categories, skills }) => ({
   buttons: categories.map((cat) => cat.name).reduce((obj, key) => ({
     ...obj,
@@ -12,12 +18,23 @@ const handleProps = ({ categories, skills }) => ({
   skills,
 });
 
+/**
+ * The resume's skills section: a bar per skill, and buttons that filter them by category.
+ *
+ * Props: `skills`, each a `title`, a `competency` from 0 to 5 and its `category` names; and
+ * `categories`, each a `name` and a `color`.
+ */
 class Skills extends Component {
   constructor(props) {
     super(props);
     this.state = handleProps({ categories: props.categories, skills: props.skills });
   }
 
+  /**
+   * The bars of the active category's skills, the most competent first.
+   *
+   * @returns {JSX.Element[]}
+   */
   getRows() {
     // search for true active categories
     const actCat = Object.keys(this.state.buttons).reduce((cat, key) => (
@@ -43,6 +60,11 @@ class Skills extends Component {
       ));
   }
 
+  /**
+   * A button per category, and 'All'.
+   *
+   * @returns {JSX.Element[]}
+   */
   getButtons() {
     return Object.keys(this.state.buttons).map((key) => (
       <CategoryButton
@@ -54,6 +76,11 @@ class Skills extends Component {
     ));
   }
 
+  /**
+   * Switch a category on, or off if it was on. At most one is on; with none, 'All' is.
+   *
+   * @param {string} label - The category clicked.
+   */
   handleChildClick = (label) => {
     this.setState((prevState) => {
       // Toggle button that was clicked. Turn all other buttons off.
@@ -67,6 +94,11 @@ class Skills extends Component {
     });
   }
 
+  /**
+   * The section.
+   *
+   * @returns {JSX.Element}
+   */
   render() {
     return (
       <div className="skills">

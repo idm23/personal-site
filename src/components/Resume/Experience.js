@@ -3,6 +3,13 @@ import PropTypes from 'prop-types';
 
 import Job from './Experience/Job';
 
+/**
+ * The resume's work experience section.
+ *
+ * @param {Object} props
+ * @param {Object[]} props.data - The jobs, as `Job` takes them.
+ * @returns {JSX.Element}
+ */
 const Experience = ({ data }) => (
   <div className="experience">
     <div className="link-to" id="experience" />

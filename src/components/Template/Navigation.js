@@ -4,7 +4,11 @@ import { Link } from 'react-router-dom';
 import Hamburger from './Hamburger';
 import routes from '../../data/routes';
 
-// Websites Navbar, displays routes defined in 'src/data/routes'
+/**
+ * The site's navigation bar, with the routes of `src/data/routes`.
+ *
+ * @returns {JSX.Element}
+ */
 const Navigation = () => (
   <header id="header">
     <h1 className="index-link">

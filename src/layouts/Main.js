@@ -7,6 +7,16 @@ import Navigation from '../components/Template/Navigation';
 import SideBar from '../components/Template/SideBar';
 import ScrollToTop from '../components/Template/ScrollToTop';
 
+/**
+ * The frame of every page: its title and description, the navigation bar and the sidebar.
+ *
+ * @param {Object} props
+ * @param {React.ReactNode} [props.children] - The page's content.
+ * @param {boolean} [props.fullPage=false] - Leave out the sidebar.
+ * @param {string} [props.title] - The page's title (default: the site's).
+ * @param {string} [props.description] - The page's description, for search engines.
+ * @returns {JSX.Element}
+ */
 const Main = (props) => (
   <HelmetProvider>
     <Analytics />
