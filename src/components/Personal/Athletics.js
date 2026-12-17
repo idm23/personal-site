@@ -3,6 +3,11 @@ import React from 'react';
 import cards from '../../data/personal/athletic_cards';
 import Card from './Card';
 
+/**
+ * The athletics section: a row of cards that scrolls sideways.
+ *
+ * @returns {JSX.Element}
+ */
 const Athletics = () => (
   <div className="athletics">
     <div className="link-to" id="athletics" />

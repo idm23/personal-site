@@ -1,6 +1,14 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 
+/**
+ * One job: the company, the position, its dates and what was done there.
+ *
+ * @param {Object} props
+ * @param {{link: string, company: string, position: string, daterange: string, points: string[]}}
+ *   props.data - The job.
+ * @returns {JSX.Element}
+ */
 const Job = ({ data }) => (
   <article className="jobs-container">
     <header>

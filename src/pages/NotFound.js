@@ -2,6 +2,11 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Helmet, HelmetProvider } from 'react-helmet-async';
 
+/**
+ * The page shown for a path with no route.
+ *
+ * @returns {JSX.Element}
+ */
 const PageNotFound = () => (
   <HelmetProvider>
     <div className="not-found">

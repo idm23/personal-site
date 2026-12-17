@@ -1,5 +1,10 @@
 import React from 'react';
 
+/**
+ * The resume's references section.
+ *
+ * @returns {JSX.Element}
+ */
 const References = () => (
   <div className="references">
     <div className="link-to" id="references" />

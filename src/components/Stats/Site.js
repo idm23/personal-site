@@ -3,6 +3,11 @@ import React, { useState, useCallback, useEffect } from 'react';
 import Table from './Table';
 import initialData from '../../data/stats/site';
 
+/**
+ * The table of statistics about the repository, filled in from GitHub's API once it answers.
+ *
+ * @returns {JSX.Element}
+ */
 const Stats = () => {
   const [data, setResponseData] = useState(initialData);
   // TODO think about persisting this somewhere

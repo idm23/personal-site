@@ -1,6 +1,15 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 
+/**
+ * One skill as a bar, as long as its competency and in its first matching category's color.
+ *
+ * @param {Object} props
+ * @param {{category: string[], competency: number, title: string}} props.data - The skill;
+ *   `competency` is from 0 to 5.
+ * @param {{name: string, color: string}[]} [props.categories=[]] - The categories' colors.
+ * @returns {JSX.Element}
+ */
 const SkillBar = ({ data, categories }) => {
   const { category, competency, title } = data;
 

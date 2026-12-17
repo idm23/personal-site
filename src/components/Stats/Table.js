@@ -3,6 +3,13 @@ import PropTypes from 'prop-types';
 
 import TableRow from './TableRow';
 
+/**
+ * A table of labelled values.
+ *
+ * @param {Object} props
+ * @param {Object[]} props.data - The rows, as `TableRow` takes them.
+ * @returns {JSX.Element}
+ */
 const Table = ({ data }) => (
   <table>
     <tbody>

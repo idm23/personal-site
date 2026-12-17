@@ -3,6 +3,11 @@ import { Link } from 'react-router-dom';
 
 import Main from '../layouts/Main';
 
+/**
+ * The front page.
+ *
+ * @returns {JSX.Element}
+ */
 const Index = () => (
   <Main
     description={"Ian Mackey's personal website."}

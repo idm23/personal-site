@@ -12,9 +12,19 @@ const count = markdown.split(/\s+/)
   .map((s) => s.replace(/\W/g, ''))
   .filter((s) => s.length).length;
 
-// Make all hrefs react router links
+/**
+ * A markdown link as a router link, so following it does not reload the site.
+ *
+ * @param {Object} props - The link's props, passed on.
+ * @returns {JSX.Element}
+ */
 const LinkRenderer = ({ ...children }) => <Link {...children} />;
 
+/**
+ * The about page, from `data/about.md`. It has no route at the moment.
+ *
+ * @returns {JSX.Element}
+ */
 const About = () => (
   <Main
     title="About"

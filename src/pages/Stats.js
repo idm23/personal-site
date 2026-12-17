@@ -6,6 +6,11 @@ import Main from '../layouts/Main';
 import Personal from '../components/Stats/Personal';
 import Site from '../components/Stats/Site';
 
+/**
+ * The page of statistics. It has no route at the moment.
+ *
+ * @returns {JSX.Element}
+ */
 const Stats = () => (
   <Main
     title="Stats"

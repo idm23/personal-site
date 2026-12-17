@@ -3,6 +3,11 @@ import { hydrate, render } from 'react-dom';
 import App from './App';
 
 // See https://reactjs.org/docs/strict-mode.html
+/**
+ * The app in React's strict mode, which warns about unsafe patterns in development.
+ *
+ * @returns {JSX.Element}
+ */
 const StrictApp = () => (
   <React.StrictMode>
     <App />
