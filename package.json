@@ -7,6 +7,9 @@
     "type": "git",
     "url": "https://github.com/idm23/personal-site.git"
   },
+  "reactSnap": {
+    "puppeteerArgs": ["--no-sandbox", "--disable-setuid-sandbox"]
+  },
   "engines": {
     "node": ">=14.x"
   },
